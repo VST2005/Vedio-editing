@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinay Tomar | Video Editor & Creative Technologist</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for professional aesthetic */
+        :root {
+            --primary-color: #EF4444; /* Tailwind red-500 */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0A0A0A; /* Deep Charcoal */
+            color: #E5E7EB; /* Light Gray */
+        }
+        .text-gradient {
+            background-image: linear-gradient(45deg, var(--primary-color), #FCD34D);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .video-placeholder {
+            /* Responsive aspect ratio for video embeds (16:9) */
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* 16:9 Aspect Ratio */
+            background-color: #1F2937; /* Darker placeholder */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #9CA3AF;
+            font-size: 1.125rem;
+            font-weight: 600;
+        }
+        .video-placeholder iframe, .video-placeholder div {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-black bg-opacity-90 shadow-lg backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold tracking-tight text-gradient">VINAY SINGH TOMAR</h1>
+            <nav class="space-x-4">
+                <a href="#portfolio" class="text-sm font-medium hover:text-red-500 transition duration-300">Portfolio</a>
+                <a href="#skills" class="text-sm font-medium hover:text-red-500 transition duration-300">Skills</a>
+                <a href="#contact" class="text-sm font-medium hover:text-red-500 transition duration-300">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="py-20 md:py-32 bg-gray-950">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-5xl md:text-7xl font-extrabold leading-tight mb-4 tracking-tighter">
+                    <span class="text-gray-200">Creative</span> <span class="text-gradient">Video Editor</span>
+                </h2>
+                <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto text-gray-400">
+                    Crafting compelling visual narratives with precision and technical mastery. Proficient in Premiere Pro, After Effects.
+                </p>
+                <a href="#portfolio" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-lg text-white bg-red-600 hover:bg-red-700 transition duration-300 shadow-xl shadow-red-500/30">
+                    View My Work <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Video Portfolio Section -->
+        <section id="portfolio" class="py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-4xl font-bold mb-12 text-center text-red-500 border-b-2 border-red-500/50 pb-2">Selected Video Work</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    
+                    <!-- Video Project 1: Focus on After Effects/Motion Graphics -->
+                    <div class="bg-gray-900 rounded-xl shadow-2xl overflow-hidden transform hover:scale-[1.01] transition duration-500">
+                        <div class="video-placeholder rounded-t-xl">
+                            <!-- REPLACE THIS DIV WITH YOUR ACTUAL VIDEO EMBED (e.g., YouTube/Vimeo iframe) -->
+                            <div class="text-center p-4">
+                                <i data-lucide="film" class="w-8 h-8 mx-auto mb-2 text-red-500"></i>
+                                Video Embed Placeholder 1
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2 text-gray-100">Dynamic Explainer Series</h4>
+                            <p class="text-gray-400 text-sm">
+                                Utilized Adobe Premiere Pro for primary editing and After Effects for sophisticated motion graphics, ensuring complex concepts were communicated clearly and engagingly. Showcases pacing and visual hierarchy.
+                            </p>
+                            <span class="inline-block mt-3 text-xs font-medium text-red-400 bg-red-900/50 px-3 py-1 rounded-full">Premiere Pro | After Effects | Motion Design</span>
+                        </div>
+                    </div>
+
+                    <!-- Video Project 2: Focus on DaVinci Resolve/Color Grading -->
+                    <div class="bg-gray-900 rounded-xl shadow-2xl overflow-hidden transform hover:scale-[1.01] transition duration-500">
+                        <div class="video-placeholder rounded-t-xl">
+                            <!-- REPLACE THIS DIV WITH YOUR ACTUAL VIDEO EMBED (e.g., YouTube/Vimeo iframe) -->
+                            <div class="text-center p-4">
+                                <i data-lucide="video" class="w-8 h-8 mx-auto mb-2 text-red-500"></i>
+                                Video Embed Placeholder 2
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2 text-gray-100">Narrative Short-Form Content</h4>
+                            <p class="text-gray-400 text-sm">
+                                Managed end-to-end post-production, including advanced color grading and detailed sound design. Project highlights  in continuity and atmospheric feel.
+                            </p>
+                            <span class="inline-block mt-3 text-xs font-medium text-red-400 bg-red-900/50 px-3 py-1 rounded-full">Color Correction | Sound Mixing</span>
+                        </div>
+                    </div>
+
+                    <!-- Video Project 3: Focus on Collaboration/AI Edits -->
+                    <div class="bg-gray-900 rounded-xl shadow-2xl overflow-hidden transform hover:scale-[1.01] transition duration-500">
+                        <div class="video-placeholder rounded-t-xl">
+                            <!-- REPLACE THIS DIV WITH YOUR ACTUAL VIDEO EMBED (e.g., YouTube/Vimeo iframe) -->
+                            <div class="text-center p-4">
+                                <i data-lucide="zap" class="w-8 h-8 mx-auto mb-2 text-red-500"></i>
+                                Video Embed Placeholder 3
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2 text-gray-100">Collaborative Brand Video</h4>
+                            <p class="text-gray-400 text-sm">
+                                Worked cross-functionally to achieve client vision. Incorporated AI-powered editing tools for efficient cleanup and subtle effects, demonstrating modern workflow adaptability.
+                            </p>
+                            <span class="inline-block mt-3 text-xs font-medium text-red-400 bg-red-900/50 px-3 py-1 rounded-full">Collaboration | Final Cut Pro (Optional) | AI Edits</span>
+                        </div>
+                    </div>
+
+                     <!-- Video Project 4: Focus on Figma/Design integration -->
+                    <div class="bg-gray-900 rounded-xl shadow-2xl overflow-hidden transform hover:scale-[1.01] transition duration-500">
+                        <div class="video-placeholder rounded-t-xl">
+                            <!-- REPLACE THIS DIV WITH YOUR ACTUAL VIDEO EMBED (e.g., YouTube/Vimeo iframe) -->
+                            <div class="text-center p-4">
+                                <i data-lucide="paintbrush" class="w-8 h-8 mx-auto mb-2 text-red-500"></i>
+                                Video Embed Placeholder 4
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2 text-gray-100">UI/UX Showcase Reel</h4>
+                            <p class="text-gray-400 text-sm">
+                                Edited a reel integrating design assets created in Figma with footage. Focus on precise synchronization and alignment with design mockups, emphasizing detail.
+                            </p>
+                            <span class="inline-block mt-3 text-xs font-medium text-red-400 bg-red-900/50 px-3 py-1 rounded-full">Figma | Attention to Detail | Synchronization</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="py-16 bg-gray-950 md:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-4xl font-bold mb-12 text-center text-red-500 border-b-2 border-red-500/50 pb-2">Core Competencies</h3>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Video Editing & Creative Tools -->
+                    <div class="bg-gray-900 p-6 rounded-xl shadow-xl border border-red-500/20">
+                        <i data-lucide="scissors" class="w-8 h-8 text-red-500 mb-4"></i>
+                        <h4 class="text-xl font-bold mb-3 text-gray-100">Video Editing Suite</h4>
+                        <ul class="space-y-2 text-gray-400 list-disc list-inside">
+                            <li>Adobe Premiere Pro</li>
+                            <li>Adobe After Effects</li>
+                        </ul>
+                    </div>
+
+                    <!-- Design & Plus One Skills -->
+                    <div class="bg-gray-900 p-6 rounded-xl shadow-xl border border-red-500/20">
+                        <i data-lucide="layers" class="w-8 h-8 text-red-500 mb-4"></i>
+                        <h4 class="text-xl font-bold mb-3 text-gray-100">Design & AI Integration</h4>
+                        <ul class="space-y-2 text-gray-400 list-disc list-inside">
+                            <li>Figma(UI/Asset Design)</li>
+                            <li>Adobe Photoshop</li>
+                            <li>AI Edits & Roto-scoping Techniques</li>
+                           
+                        </ul>
+                    </div>
+                    
+                    <!-- Soft Skills & Technical Foundation -->
+                    <div class="bg-gray-900 p-6 rounded-xl shadow-xl border border-red-500/20">
+                        <i data-lucide="users" class="w-8 h-8 text-red-500 mb-4"></i>
+                        <h4 class="text-xl font-bold mb-3 text-gray-100">Collaboration & Technical Base</h4>
+                        <ul class="space-y-2 text-gray-400 list-disc list-inside">
+                            <li>Excellent Communication & Collaboration</li>
+                            <li>Strong Attention to Detail </li>
+                            <li>Time Management & Workflow Efficiency</li>
+                            <li>Knowledge In: Python, MERN Stack (as a technical background)</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 md:py-24">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h3 class="text-4xl font-bold mb-6 text-red-500">Ready to Work</h3>
+                <p class="text-lg text-gray-400 mb-8">
+                    I am excited about the opportunity to contribute my creative vision and technical skills to the Clarity team. Let's connect!
+                </p>
+                
+                <div class="flex flex-col space-y-4 sm:space-y-0 sm:flex-row sm:justify-center sm:space-x-8">
+                    <div class="flex items-center justify-center text-gray-300">
+                        <i data-lucide="mail" class="w-5 h-5 mr-2 text-red-500"></i>
+                        <a href="mailto:tomarvinay2005@gmail.com" class="hover:text-red-500">tomarvinay2005@gmail.com</a>
+                    </div>
+                    <div class="flex items-center justify-center text-gray-300">
+                        <i data-lucide="phone" class="w-5 h-5 mr-2 text-red-500"></i>
+                        <a href="tel:+919993482508" class="hover:text-red-500">+91 9993482508</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-gray-500">
+            &copy; 2025 Vinay Tomar. Portfolio built for Clarity Recruitment Drive.
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
